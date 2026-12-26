@@ -1,7 +1,7 @@
 ---
 name: human-ui-copy
 description: Judge, transform and verify AI-written pages and copy. Judges copy perspective and structural evenness with must/judgement scales; transforms a template-shaped page into a specific one with a fixed seven-step procedure; verifies the result with a self-score and a mechanical checker. Includes remediation and delta modes, accessibility intersections, dynamic/SSR states, an explicit whitelist, and a walkthrough example.
-license: MIT
+license: LicenseRef-MITNC-1.1
 ---
 
 # human-ui-copy
